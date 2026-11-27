@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Virtual Department Notice Board</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div style="background: white; text-align: center; padding: 15px; border-bottom: 4px solid orange;">
+  <h1 style="color: orange; margin: 0; font-size: 32px;">Lovely Professional University</h1>
+</div>
+
+<header>
+  <h2 style="display:inline">Department Notice Board</h2>
+
+  <select id="role" onchange="changeRole()">
+    <option value="Student">Student</option>
+    <option value="Faculty">Faculty</option>
+    <option value="Admin">Admin</option>
+  </select>
+</header>
+
+<div class="container">
+
+  <!-- Notice creation form (only Faculty and Admin can see) -->
+  <div class="box" id="formBox">
+    <h3>Create Notice</h3>
+    <input type="text" id="title" placeholder="Title">
+    <textarea id="desc" rows="3" placeholder="Description"></textarea>
+    <select id="category">
+      <option>Exam</option>
+      <option>Event</option>
+      <option>Class</option>
+      <option>Scholarship</option>
+      <option>General</option>
+    </select>
+    <select id="priority">
+      <option>High</option>
+      <option selected>Medium</option>
+      <option>Low</option>
+    </select>
+    <select id="audience">
+      <option value="All">Audience: Everyone</option>
+      <option value="Student">Audience: Students</option>
+      <option value="Faculty">Audience: Faculty</option>
+      <option value="Admin">Audience: Admin only</option>
+    </select>
+    Publish date: <input type="date" id="pubDate">
+    Expiry date: <input type="date" id="expDate">
+    Attachment (small file): <input type="file" id="file">
+    <button onclick="addNotice()">Publish Notice</button>
+  </div>
+
+  <!-- Search and filter -->
+  <div class="box">
+    <input type="text" id="search" placeholder="Search notices..." onkeyup="showNotices()">
+    <select id="filterCat" onchange="showNotices()">
+      <option value="All">All Categories</option>
+      <option>Exam</option>
+      <option>Event</option>
+      <option>Class</option>
+      <option>Scholarship</option>
+      <option>General</option>
+    </select>
+  </div>
+
+  <div class="tabs">
+    <button id="tabActive" class="active" onclick="setTab('active')">Active Notices</button>
+    <button id="tabArchive" onclick="setTab('archive')">Archive</button>
+  </div>
+  <br>
+
+  <div id="list"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

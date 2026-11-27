@@ -1,0 +1,79 @@
+body {
+  font-family: Arial, sans-serif;
+  background: whitesmoke;
+  margin: 0;
+}
+
+header {
+  background: darkslategray;
+  color: white;
+  padding: 15px;
+}
+
+header select {
+  margin-left: 10px;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+.box {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid lightgray;
+}
+
+input, select, textarea {
+  padding: 6px;
+  margin: 4px 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 7px 12px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.notice {
+  background: white;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-left: 6px solid gray;
+}
+
+.High {
+  border-left-color: red;
+}
+
+.Medium {
+  border-left-color: orange;
+}
+
+.Low {
+  border-left-color: green;
+}
+
+.pinned {
+  background: lightyellow;
+}
+
+.small {
+  color: dimgray;
+  font-size: 13px;
+}
+
+.tabs button {
+  background: gainsboro;
+  border: 1px solid darkgray;
+}
+
+.tabs button.active {
+  background: darkslategray;
+  color: white;
+}
